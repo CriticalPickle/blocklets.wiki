@@ -1,1 +1,12 @@
-Welcome to the blocklets wiki (coming soon)!
+### Welcome to the Blocklets mod wiki! This is the official spot for all information about your little new Minecraft companion. 
+
+Please visit [Getting Started](https://github.com/CriticalPickle/blocklets/wiki/Getting-Started), if you are new to the mod and unsure how to start.
+
+_Please note that this wiki will only reflect the latest mod version, unless otherwise noted._
+
+### Current Pages:
+* Coming soon!
+
+--
+
+The Blocklets mod attempts to use various data driven components to implement its functionality. If you would like to view more info on the mod data, block, or item tags, please visit the technical documentation page (coming soon).
