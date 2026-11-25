@@ -33,7 +33,7 @@ This block is used to create, or incubate, [Blocklets](https://github.com/Critic
 Incubation chambers can be dyed by right-clicking on them with any dye! However, note that **breaking an incubation chamber will currently remove any color** applied to it.
 
 ### Concrete Powder Conversion
-Filled incubation chambers will turn any concrete powder into concrete!
+Filled incubation chambers will turn any concrete powder placed inside into concrete!
 
 ### Water Removal
 Water can also be removed from an incubation chamber by right-clicking with an empty bucket.
