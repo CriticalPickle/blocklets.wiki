@@ -6,4 +6,4 @@
 * [Blocklets](https://github.com/CriticalPickle/blocklets/wiki/Blocklets)
 ***
 
-⚙️ Technical Docs<br><br>
+⚙️ Technical Docs (Coming Soon)<br><br>
