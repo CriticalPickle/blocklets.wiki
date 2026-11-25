@@ -21,5 +21,7 @@ Links to Download Pages:
 * [Modrinth](https://modrinth.com/mod/blocklets)
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/blocklets)
 
+***
+
 Other Minecraft Mods by CriticalPickle:
 * [Critical Crates](https://github.com/CriticalPickle/critical-crates/wiki)
