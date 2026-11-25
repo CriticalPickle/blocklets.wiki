@@ -23,13 +23,12 @@ There are currently 17 incubation chamber styles and use in this mod:
 16. Magenta Stained
 17. Pink Stained
 
-## Usage
+## Usage & Features
 ### Incubation
 This block is used to create, or incubate, [Blocklets](https://github.com/CriticalPickle/blocklets/wiki/Blocklets). First, fill the incubation chamber by right-clicking on it with a bucket of water. Next, right-click it with any solid block, two black colored blocks, and one white colored block. The currently supported colored blocks are concrete, concrete powder, and wool. This will start the incubation process.
 
 <img width="640" height="336" alt="Half grown Blocklet in incubation chamber" src="https://github.com/user-attachments/assets/37237fac-0c4e-42f1-a020-a09704646964" />
 
-## Features
 ### Dyeing
 Incubation chambers can be dyed by right-clicking on them with any dye! However, note that **breaking an incubation chamber will currently remove any color** applied to it.
 
