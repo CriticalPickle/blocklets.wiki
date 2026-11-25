@@ -1,4 +1,4 @@
-### Welcome to the Blocklets mod wiki! This is the official spot for all information about your little new Minecraft companion. 
+### Welcome to the Blocklets mod wiki! This is the official spot for all information about your new little Minecraft companion. 
 
 ***
 
