@@ -25,7 +25,7 @@ There are currently 17 incubation chamber styles and use in this mod:
 
 ## Usage and Features
 ### Incubation
-This block is used to create, or incubate, [Blocklets](https://github.com/CriticalPickle/blocklets/wiki/Blocklets). First, fill the incubation chamber by right-clicking on it with a bucket of water. Next, right-click it with any solid block, two black colored blocks, and one white colored block. The currently supported colored blocks are concrete, concrete powder, and wool. This will start the incubation process. If you regret starting the process, simply shift and right-click to remove all blocks placed inside.
+This block is used to create, or incubate, [Blocklets](https://github.com/CriticalPickle/blocklets/wiki/Blocklets). First, fill the incubation chamber by right-clicking on it with a bucket of water. Next, right-click it with any solid block, two black colored blocks, and one white colored block. The currently supported colored blocks are concrete, concrete powder, and wool. This will start the incubation process. To stop the process, simply shift and right-click to remove all blocks placed inside.
 
 <img width="640" height="336" alt="Half grown Blocklet in incubation chamber" src="https://github.com/user-attachments/assets/37237fac-0c4e-42f1-a020-a09704646964" />
 
