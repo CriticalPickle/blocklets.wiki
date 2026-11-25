@@ -5,7 +5,7 @@ Please visit [Getting Started](https://github.com/CriticalPickle/blocklets/wiki/
 _Please note that this wiki will only reflect the latest mod version, unless otherwise noted._
 
 ### Current Pages:
-* Coming soon!
+* [Incubation Chamber](https://github.com/CriticalPickle/blocklets/wiki/Incubation-Chamber)
 
 --
 
