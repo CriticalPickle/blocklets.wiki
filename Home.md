@@ -6,6 +6,7 @@ _Please note that this wiki will only reflect the latest mod version, unless oth
 
 ### Current Pages:
 * [Incubation Chamber](https://github.com/CriticalPickle/blocklets/wiki/Incubation-Chamber)
+* [Blocklets](https://github.com/CriticalPickle/blocklets/wiki/Blocklets)
 
 --
 
