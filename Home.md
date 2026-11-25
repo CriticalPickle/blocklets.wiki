@@ -16,7 +16,7 @@ The Blocklets mod attempts to use various data driven components to implement it
 
 ***
 
-Links to Official Downloads:
+Links to Official Download Pages:
 * [GitHub](https://github.com/CriticalPickle/blocklets/releases)
 * [Modrinth](https://modrinth.com/mod/blocklets)
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/blocklets)
