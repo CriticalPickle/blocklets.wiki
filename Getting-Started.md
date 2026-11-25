@@ -16,3 +16,4 @@ It's that simple!
 Current Pages:
 
 🏠 [Back to Home](https://github.com/CriticalPickle/blocklets/wiki)
+* [Incubation Chamber](https://github.com/CriticalPickle/blocklets/wiki/Incubation-Chamber)
