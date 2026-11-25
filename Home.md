@@ -14,4 +14,5 @@ The Blocklets mod attempts to use various data driven components to implement it
 
 --
 
-[Other Minecraft Mods by CriticalPickle](https://github.com/stars/CriticalPickle/lists/minecraft-mods)
+Other Minecraft Mods by CriticalPickle:
+* [Critical Crates](https://github.com/CriticalPickle/critical-crates/wiki)
