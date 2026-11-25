@@ -1,5 +1,5 @@
 ## Obtaining
-The incubation chamber is designed for mid to late game with the following recipe:
+The incubation chamber is designed for mid to late game with the following recipe using any vanilla quartz slabs:
 
 ![Incubation chamber Minecraft recipe](https://github.com/user-attachments/assets/e58efe3e-0c39-4b57-b9af-64ab46bf4c8f)
 
