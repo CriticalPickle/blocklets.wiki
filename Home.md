@@ -12,7 +12,7 @@ _Please note that this wiki will only reflect the latest mod version, unless oth
 
 --
 
-The Blocklets mod attempts to use various data driven components to implement its functionality. If you would like to view more info on the mod data, block, or item tags, please visit the technical documentation page (coming soon).
+The Blocklets mod attempts to use various data driven components to implement its functionality. If you would like to view more info on the mod data, block, or item tags, please visit the [technical documentation page](https://github.com/CriticalPickle/blocklets/wiki/Technical-Documentation).
 
 ***
 
