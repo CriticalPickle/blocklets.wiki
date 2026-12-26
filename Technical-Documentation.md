@@ -6,6 +6,8 @@ These technical documents are aimed toward possible higher level, data pack driv
 
 All current tags used for this mod relate to how a Blocklet is interacted with, incubated, or performs its tasks. Reference below for a comprehensive list.
 
+--
+
 ### Blocklet Body Whitelist
 
 #### Purpose
@@ -26,6 +28,8 @@ The one and only entry in values is ``#c:chests``. Therefore, the default file l
 #### File Path 
 
 Data packs can add to or replace this file using the path of or a similar path to ``./data/blocklets/tags/block/blocklet_body_whitelist.json``.
+
+--
 
 ### Blocklet Arms/Legs Whitelist
 
@@ -50,6 +54,8 @@ The default values for these tags are black concrete, black concrete powder, and
 
 Data packs can add to or replace this file using the paths of or similar paths to ``./data/blocklets/tags/block/blocklet_arms_whitelist.json`` and ``./data/blocklets/tags/block/blocklet_legs_whitelist.json``.
 
+--
+
 ### Blocklet Eyes Whitelist
 
 This determines the whitelisted blocks for a Blocklet's eyes, regarding incubation. Similarly to the previous tags, this determines the incubation blocks or materials that are valid for the Blocklet's eyes, when inserting blocks into the chamber.
@@ -70,5 +76,7 @@ The default values for this tag are white concrete, white concrete powder, and w
 #### File Path 
 
 Data packs can add to or replace this file using the path of or a similar path to ``./data/blocklets/tags/block/blocklet_eyes_whitelist.json``.
+
+--
 
 ## More Coming Soon!
